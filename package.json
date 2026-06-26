@@ -1,0 +1,12 @@
+{
+  "name": "rest-node-hello",
+  "version": "1.0.0",
+  "description": "Servidor Node.js com endpoint /hello",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
